@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.shehanhemsith11270/verdant-quant",
+  "title": "VerdantQuant: Market Regime & ATR Risk",
+  "description": "Market regime detection, 32 stationary features, ATR stop-loss sizing & CPI/FOMC blackouts.",
+  "websiteUrl": "https://apify.com/shehan_hemsith/verdant-quant",
+  "repository": {
+    "url": "https://github.com/shehanhemsith11270/verdant-quant-starters",
+    "source": "github",
+    "id": "1517961879"
+  },
+  "version": "1.0.5",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://shehan-hemsith--verdant-quant.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token: 'Bearer YOUR_APIFY_TOKEN' (free token at console.apify.com/settings/integrations)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

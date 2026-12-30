@@ -1,8 +1,9 @@
 # VerdantQuant Starter Kits: Python, TypeScript, n8n & MCP AI-Agent Templates
 
 [![Apify Store](https://img.shields.io/badge/Apify_Store-VerdantQuant_API_%2B_MCP-059669?style=for-the-badge)](https://apify.com/shehan_hemsith/verdant-quant)
-[![Protocol](https://img.shields.io/badge/MCP-JSON--RPC_2.0-0F172A?style=for-the-badge)](https://apify.com/shehan_hemsith/verdant-quant)
+[![Protocol](https://img.shields.io/badge/MCP-Streamable_HTTP-0F172A?style=for-the-badge)](https://apify.com/shehan_hemsith/verdant-quant)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](./LICENSE)
+[![shehanhemsith11270/verdant-quant-starters MCP server](https://glama.ai/mcp/servers/shehanhemsith11270/verdant-quant-starters/badges/score.svg)](https://glama.ai/mcp/servers/shehanhemsith11270/verdant-quant-starters)
 
 Official open-source starter templates for **[VerdantQuant: Market Regime & ATR Risk API + MCP](https://apify.com/shehan_hemsith/verdant-quant)** — a stateless, asset-agnostic quantitative market intelligence engine for **Crypto, Stocks, Forex, Gold (`XAUUSD`), and Indices**.
 
