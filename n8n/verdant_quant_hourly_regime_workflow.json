@@ -1,0 +1,61 @@
+{
+  "name": "VerdantQuant Hourly Market Regime & CPI Blackout Filter",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [{ "field": "hours", "hoursInterval": 1 }]
+        }
+      },
+      "id": "1",
+      "name": "Every 1 Hour",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [220, 280]
+    },
+    {
+      "parameters": {
+        "url": "https://shehan-hemsith--verdant-quant.apify.actor/v1/macro-blackout",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Authorization", "value": "Bearer apify_api_REPLACE_WITH_YOUR_TOKEN" }
+          ]
+        }
+      },
+      "id": "2",
+      "name": "Check US CPI & FOMC Blackout",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [470, 280]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://shehan-hemsith--verdant-quant.apify.actor/v1/regime-diagnose",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Authorization", "value": "Bearer apify_api_REPLACE_WITH_YOUR_TOKEN" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\"symbol\": \"BTCUSD\", \"interval\": \"1h\", \"candles\": $json.candles}"
+      },
+      "id": "3",
+      "name": "VerdantQuant Regime Diagnose",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [740, 280]
+    }
+  ],
+  "connections": {
+    "Every 1 Hour": {
+      "main": [[{ "node": "Check US CPI & FOMC Blackout", "type": "main", "index": 0 }]]
+    },
+    "Check US CPI & FOMC Blackout": {
+      "main": [[{ "node": "VerdantQuant Regime Diagnose", "type": "main", "index": 0 }]]
+    }
+  }
+}

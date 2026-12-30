@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+node_modules/
+.env
+publish_starters_to_github.bat
+_push_github.py

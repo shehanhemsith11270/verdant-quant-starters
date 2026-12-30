@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "verdant-quant": {
+      "url": "https://shehan-hemsith--verdant-quant.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer apify_api_REPLACE_WITH_YOUR_TOKEN"
+      }
+    }
+  }
+}
